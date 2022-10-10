@@ -1,7 +1,6 @@
 This Wiki functions as a setup Guide for the infrastructure below.
 
 ```mermaid
-%%{init: {'theme': 'base'}}%%
 flowchart TD
 
     http_ressource(HTTP/S Ressource)
