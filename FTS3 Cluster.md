@@ -5,7 +5,7 @@ Setting up the FTS3 cluster needs at least three machines:
 3. At least one FTS3 node machine.
 
 x.509 client and server certificates are required. If you do not have an authority to create these,
-you may find a guide [[here|X.509 keys.md]].
+you may find a guide [[here|X.509 keys]].
 
 Credentials to an S3 bucket are required. Further, the bucket needs to be [[configured|S3 policies]].
 
