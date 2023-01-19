@@ -1,3 +1,3 @@
 This Wiki functions as a setup Guide for the infrastructure below.
 
-[[images/infrastructure.jpg|alt=infra]]
+[[images/infrastructure_revised.png|alt=infra]]
